@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            padding: 40px;
+        }
+
+        .box {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    {% if admin %}
+        <h1>{{ admin.admin_name }}</h1>
+        <p>ID: {{ admin.id }}</p>
+        <p>Role: {{ admin.role }}</p>
+    {% else %}
+        <h2>Admin not found</h2>
+    {% endif %}
+
+    <a href="/admins/">Back</a>
+</div>
+
+</body>
+</html>

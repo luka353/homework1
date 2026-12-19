@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admins</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Admins</h1>
+
+{% for admin in admins %}
+<div class="card">
+    <h2>{{ admin.admin_name }}</h2>
+    <p>Role: {{ admin.role }}</p>
+    <a href="/admins/{{ admin.id }}/">View Details</a>
+</div>
+{% endfor %}
+
+</body>
+</html>
